@@ -1,0 +1,361 @@
+/* App.css - Facebook-inspired theme */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+  background-color: #F0F2F5; /* Facebook background grey */
+  color: #050505;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #FFFFFF;
+  color: #1877F2; /* Facebook Blue */
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 60px;
+}
+
+.navbar h2 {
+  border: none;
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding: 0;
+}
+
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-greeting {
+  font-weight: 600;
+  color: #050505;
+}
+
+.logout-btn {
+  background-color: #E4E6EB;
+  color: #050505;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #D8DADF;
+}
+
+/* Layout with Sidebar */
+.dashboard-layout {
+  display: flex;
+  flex: 1;
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.sidebar {
+  width: 280px;
+  padding: 1rem 0.5rem;
+  position: sticky;
+  top: 60px;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+}
+
+.sidebar-menu {
+  list-style: none;
+}
+
+.sidebar-item {
+  padding: 0.5rem;
+  margin-bottom: 0.25rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #050505;
+  transition: background-color 0.2s;
+}
+
+.sidebar-item:hover {
+  background-color: #E4E6EB;
+}
+
+.sidebar-item.active {
+  background-color: #EBF5FF;
+  color: #1877F2;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.dashboard-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+/* Typography */
+h2 {
+  color: #050505;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+h3 {
+  color: #65676B;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Forms & Inputs */
+.form-container {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #050505;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #CCD0D5;
+  border-radius: 6px;
+  font-family: inherit;
+  background-color: #F0F2F5;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #1877F2;
+  box-shadow: 0 0 0 2px #EBF5FF;
+}
+
+/* Buttons */
+button {
+  transition: all 0.2s;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.submit-btn {
+  background-color: #1877F2;
+  color: white;
+  padding: 0.75rem 1.5rem;
+}
+.submit-btn:hover { background-color: #166FE5; }
+
+.signup-btn {
+  background-color: #42B72A; /* Facebook Green */
+  color: white;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.1rem;
+}
+.signup-btn:hover { background-color: #36A420; }
+
+.cancel-btn {
+  background-color: #FA3E3E;
+  color: white;
+  padding: 0.5rem 1rem;
+}
+.cancel-btn:hover { background-color: #E23131; }
+
+.action-btn {
+  background-color: #E4E6EB;
+  color: #050505;
+  padding: 0.5rem 1rem;
+}
+.action-btn:hover { background-color: #D8DADF; }
+
+.neutral-btn {
+  background-color: #E4E6EB;
+  color: #050505;
+  padding: 0.75rem 1.5rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.search-bar input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border-radius: 20px;
+  border: none;
+  background-color: #F0F2F5;
+  font-size: 1rem;
+}
+.search-bar input:focus {
+  outline: none;
+  background-color: #E4E6EB;
+}
+
+/* Tables */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th, .data-table td {
+  padding: 1rem 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid #E4E6EB;
+}
+
+.data-table th {
+  color: #65676B;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Badges */
+.badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge.pending { background-color: #E4E6EB; color: #050505; }
+.badge.accepted { background-color: #E7F3FF; color: #1877F2; }
+.badge.declined { background-color: #FFEBE8; color: #FA3E3E; }
+.badge.canceled { background-color: #F0F2F5; color: #65676B; }
+
+/* Login Page Layout */
+.login-page-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #F0F2F5;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.login-content {
+  display: flex;
+  max-width: 980px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+@media (max-width: 800px) {
+  .login-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.login-branding {
+  flex: 1;
+}
+
+.login-branding h1 {
+  color: #1877F2;
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.login-branding p {
+  font-size: 1.5rem;
+  color: #1C1E21;
+}
+
+.login-box {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.divider {
+  border-bottom: 1px solid #DADDE1;
+  margin: 1.5rem 0;
+}
+
+/* Modal Popup */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 500px;
+}
+
+.text-center { text-align: center; }
+.mt-4 { margin-top: 1rem; }
